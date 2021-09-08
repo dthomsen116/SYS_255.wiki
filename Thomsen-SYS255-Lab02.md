@@ -3,24 +3,18 @@
 
 ## Common Responses
 
-This lab focuses on adding 
+This lab focuses on working with the Active Directory in order to make a new domain and connect the workstation from the previous lab to it. The lab also showed the many steps involved in making sure all the pieces of the domain puzzle fit together perfectly to make a working DNS.
 
 ## Important Key Words/Commands:
 
-* WAN - Wireless Area Network
+* Active Directory - "a database and set of services that connect users with the network resources they need to get their work done" ([Source](https://www.quest.com/solutions/active-directory/what-is-active-directory.aspx))
 
-* LAN - Local Area Network
-
-* Firewall - Part of a computer network that controls the communication in and out of the system
-
-* Virtual Machine - A computer that is run from a host machine that acts as a separate machine entirely 
-
-* GUI - Graphical User Interface
+* Domain - A subdivision of a local network that uses a common suffix to connect multiple devices
 
 * DNS - Domain Name System (translates data into information the computer can understand)
 
+* Host -  The device that is connected to a computer network and communicates with other hosts
+
 ## Problems and Solutions
 
-In this lab there were many problems that I had encountered. I was unable to ping the champlain.edu website after setting up the WAN and LAN which had made it impossible to continue further into the lab. In order to solve this I had tried everything such as restarting the firewall, restarting the workstation, looking through the IPV4 settings, checking the "wiring" in VSphere, restarting the WAN and LAN interfaces, and retrying the GUI information as well. 
-
-The solution was much more simple than I thought it would have been. One of the other students workstations was not configured right which had messed up the WAN for the rest of the workstations. After the easy fix it was all smooth sailing and the rest of the lab was complete without issue.
+In this lab there were very few problems that I ran into. The only issues I had were miniscule and easily fixed such as having to reboot the device or the internet. 
