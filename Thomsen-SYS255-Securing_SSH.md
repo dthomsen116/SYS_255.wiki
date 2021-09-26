@@ -1,1 +1,1 @@
-a
+In this lab, the goal was to remove the root's access to login to the DHCP. The first step was to open up the ssh config data with "vi /etc/ssh/sshd_config" and then from there the only step was to change the PermitRootLogin calue to "no" rather than "yes" After this the dhcp just had to be restarted then using the grep command we were able to see if it worked. 
