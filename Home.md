@@ -8,4 +8,5 @@ Welcome to the SYS_255 wiki!
 
 [Thomsen SYS255 Lab04](https://github.com/dthomsen116/SYS_255/wiki/Thomsen-SYS255-Lab04)
 
-[Thomsen SYS255 Securing_SSH](https://github.com/dthomsen116/SYS_255/wiki/Thomsen-SYS255-Securing_SSH)
+[Thomsen SYS255 File Permissions](https://github.com/dthomsen116/SYS_255/wiki/Thomsen-SYS255-FilePermissions)
+
