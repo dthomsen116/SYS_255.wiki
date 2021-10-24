@@ -1,19 +1,17 @@
-# Lab 05
+# Lab 06
 
 
 ## Common Responses
 
-This Lab focuses on the creation of OUs as well as putting policies in place 
+This Lab is an introduction to Windows Core and an explanation as to how to set up a file server on the Core machine.
 
 ## Important Key Words/Commands:
 
-OU: Organizational Unit is similar to a folder that holds different users or computers. 
+sconfig: very similar to nmtui which was used in a previous lab, allows the user to edit network settings from a terminal 
 
-Policy: A rule set in place to control different groups or users.
-
-Groups: A way to make a collection of users or devices to set group policies rather than setting them all individually.
+gpresults: This is a command that will show the current group policies that are set in place as well as showing other information related to them. 
 
 
 ## Problems and Solutions
 
-I did not have many problems with this lab as it was relatively straightforward. There were a few hiccups but nothing that wasn't fixed easily.
+I had ran through most of this lab without issue however creating a mapped drive had caused much trouble for me and my surrounding peers. We all tried about a thousand different settings as well as deleting and remaking the drives to attempt to get the settings in order for it to work properly. After much trial and error messing with command lines and windows core and permissions and shared drives it had eventually worked from what feels like pure luck. 
