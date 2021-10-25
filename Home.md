@@ -16,3 +16,5 @@ Welcome to the SYS_255 wiki!
 
 [Thomsen SYS255 Lab06](https://github.com/dthomsen116/SYS_255/wiki/Thomsen-SYS255-Lab06)
 
+[Thomsen SYS255 DHCP](https://github.com/dthomsen116/SYS_255/wiki/Thomsen-SYS255-DHCP)
+
